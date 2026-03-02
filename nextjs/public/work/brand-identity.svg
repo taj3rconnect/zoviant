@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0F14"/>
+      <stop offset="100%" style="stop-color:#1C2030"/>
+    </linearGradient>
+    <linearGradient id="swatch1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9821C"/>
+      <stop offset="100%" style="stop-color:#E06B0A"/>
+    </linearGradient>
+    <linearGradient id="swatch2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0089F7"/>
+      <stop offset="100%" style="stop-color:#006DD4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="533" fill="url(#bg6)"/>
+
+  <!-- Background elements -->
+  <circle cx="650" cy="100" r="200" fill="#F9821C" opacity="0.04"/>
+  <circle cx="150" cy="420" r="180" fill="#0089F7" opacity="0.04"/>
+
+  <!-- Logo showcase area -->
+  <rect x="28" y="28" width="344" height="240" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <!-- Large logo display -->
+  <rect x="80" y="80" width="140" height="40" rx="8" fill="#F9821C" opacity="0.9"/>
+  <rect x="234" y="80" width="100" height="40" rx="8" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="290" cy="100" r="16" fill="#0089F7" opacity="0.6"/>
+  <!-- Logo text lines -->
+  <rect x="80" y="140" width="240" height="24" rx="5" fill="#ffffff" opacity="0.85"/>
+  <rect x="80" y="172" width="180" height="14" rx="4" fill="#ffffff" opacity="0.3"/>
+  <rect x="80" y="194" width="200" height="10" rx="3" fill="#ffffff" opacity="0.2"/>
+  <!-- Logo on dark -->
+  <rect x="80" y="218" width="80" height="32" rx="8" fill="#F9821C"/>
+  <rect x="172" y="222" width="100" height="14" rx="4" fill="#ffffff" opacity="0.2"/>
+  <rect x="172" y="240" width="70" height="8" rx="3" fill="#ffffff" opacity="0.15"/>
+
+  <!-- Color palette -->
+  <rect x="28" y="284" width="344" height="100" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="44" y="300" width="80" height="10" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="44" y="322" width="60" height="40" rx="8" fill="url(#swatch1)"/>
+  <rect x="116" y="322" width="60" height="40" rx="8" fill="url(#swatch2)"/>
+  <rect x="188" y="322" width="60" height="40" rx="8" fill="#0D0F14" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <rect x="260" y="322" width="60" height="40" rx="8" fill="#ffffff"/>
+  <rect x="332" y="322" width="28" height="40" rx="8" fill="#718096"/>
+  <rect x="44" y="368" width="40" height="8" rx="3" fill="#F9821C" opacity="0.6"/>
+  <rect x="116" y="368" width="40" height="8" rx="3" fill="#0089F7" opacity="0.6"/>
+  <rect x="188" y="368" width="36" height="8" rx="3" fill="#ffffff" opacity="0.35"/>
+  <rect x="260" y="368" width="32" height="8" rx="3" fill="#ffffff" opacity="0.35"/>
+
+  <!-- Typography -->
+  <rect x="28" y="400" width="344" height="120" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="44" y="416" width="70" height="10" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="44" y="436" width="280" height="28" rx="5" fill="#ffffff" opacity="0.85"/>
+  <rect x="44" y="472" width="240" height="18" rx="4" fill="#ffffff" opacity="0.5"/>
+  <rect x="44" y="498" width="200" height="12" rx="3" fill="#ffffff" opacity="0.25"/>
+
+  <!-- Mockup cards right side -->
+  <rect x="388" y="28" width="384" height="156" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <!-- Business card -->
+  <rect x="408" y="44" width="220" height="124" rx="10" fill="#141720" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <rect x="420" y="60" width="70" height="20" rx="4" fill="#F9821C"/>
+  <rect x="420" y="88" width="120" height="12" rx="3" fill="#ffffff" opacity="0.8"/>
+  <rect x="420" y="108" width="90" height="8" rx="3" fill="#ffffff" opacity="0.35"/>
+  <rect x="420" y="122" width="110" height="6" rx="3" fill="#ffffff" opacity="0.25"/>
+  <rect x="420" y="136" width="80" height="6" rx="3" fill="#F9821C" opacity="0.6"/>
+  <!-- Second card angled behind -->
+  <rect x="540" y="56" width="220" height="124" rx="10" fill="#F9821C" opacity="0.9" transform="rotate(-5 540 56)"/>
+  <rect x="556" y="80" width="140" height="10" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="556" y="98" width="100" height="8" rx="3" fill="#ffffff" opacity="0.35"/>
+
+  <!-- Icons showcase -->
+  <rect x="388" y="200" width="184" height="184" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="404" y="216" width="70" height="10" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="408" y="240" width="52" height="52" rx="12" fill="rgba(249,130,28,0.15)"/>
+  <rect x="420" y="252" width="28" height="28" rx="6" fill="#F9821C" opacity="0.7"/>
+  <rect x="472" y="240" width="52" height="52" rx="12" fill="rgba(0,137,247,0.15)"/>
+  <rect x="484" y="252" width="28" height="28" rx="6" fill="#0089F7" opacity="0.7"/>
+  <rect x="536" y="240" width="52" height="52" rx="12" fill="rgba(34,197,94,0.15)"/>
+  <rect x="548" y="252" width="28" height="28" rx="6" fill="#22c55e" opacity="0.7"/>
+  <rect x="408" y="304" width="52" height="52" rx="12" fill="rgba(139,92,246,0.15)"/>
+  <rect x="420" y="316" width="28" height="28" rx="6" fill="#8b5cf6" opacity="0.7"/>
+  <rect x="472" y="304" width="52" height="52" rx="12" fill="rgba(236,72,153,0.15)"/>
+  <rect x="484" y="316" width="28" height="28" rx="6" fill="#ec4899" opacity="0.7"/>
+  <rect x="536" y="304" width="52" height="52" rx="12" fill="rgba(249,130,28,0.15)"/>
+  <rect x="548" y="316" width="28" height="28" rx="6" fill="#F9821C" opacity="0.35"/>
+
+  <!-- Pattern/texture sample -->
+  <rect x="588" y="200" width="184" height="184" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="604" y="216" width="60" height="10" rx="3" fill="#ffffff" opacity="0.5"/>
+  <!-- Grid pattern swatch -->
+  <rect x="604" y="236" width="152" height="100" rx="8" fill="#0D0F14"/>
+  <pattern id="brandgrid" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+    <rect x="0" y="0" width="10" height="10" fill="#F9821C" opacity="0.08"/>
+    <rect x="10" y="10" width="10" height="10" fill="#F9821C" opacity="0.04"/>
+  </pattern>
+  <rect x="604" y="236" width="152" height="100" rx="8" fill="url(#brandgrid)"/>
+  <rect x="632" y="270" width="96" height="32" rx="8" fill="#F9821C" opacity="0.9"/>
+  <rect x="644" y="279" width="72" height="14" rx="3" fill="#ffffff" opacity="0.8"/>
+  <rect x="604" y="348" width="152" height="28" rx="8" fill="rgba(249,130,28,0.1)"/>
+  <rect x="616" y="356" width="120" height="12" rx="4" fill="#F9821C" opacity="0.4"/>
+
+  <!-- Social templates -->
+  <rect x="388" y="400" width="384" height="120" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="404" y="416" width="80" height="10" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="408" y="436" width="108" height="64" rx="8" fill="#F9821C" opacity="0.85"/>
+  <rect x="416" y="448" width="70" height="10" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="416" y="466" width="80" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="416" y="480" width="60" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="528" y="436" width="108" height="64" rx="8" fill="#141720" stroke="#F9821C" stroke-width="1"/>
+  <rect x="536" y="452" width="70" height="8" rx="3" fill="#ffffff" opacity="0.6"/>
+  <rect x="536" y="468" width="80" height="10" rx="3" fill="#F9821C" opacity="0.7"/>
+  <rect x="648" y="436" width="108" height="64" rx="8" fill="rgba(0,137,247,0.85)"/>
+  <rect x="656" y="452" width="70" height="8" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="656" y="468" width="80" height="10" rx="3" fill="#ffffff" opacity="0.9"/>
+
+  <rect x="0" y="490" width="800" height="43" fill="#0D0F14" opacity="0.9"/>
+  <text x="24" y="512" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#F9821C">Brand Identity System</text>
+  <text x="24" y="528" font-family="system-ui,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">Logo · Color system · Typography · Social templates · Icon set</text>
+</svg>

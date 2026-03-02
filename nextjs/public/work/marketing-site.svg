@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0F14"/>
+      <stop offset="100%" style="stop-color:#1C2030"/>
+    </linearGradient>
+    <linearGradient id="hero4" x1="135deg" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E06B0A"/>
+      <stop offset="50%" style="stop-color:#F9821C"/>
+      <stop offset="100%" style="stop-color:#0089F7"/>
+    </linearGradient>
+    <linearGradient id="card4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1C2030"/>
+      <stop offset="100%" style="stop-color:#252A3A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="533" fill="url(#bg4)"/>
+
+  <!-- Nav -->
+  <rect x="0" y="0" width="800" height="56" fill="rgba(13,15,20,0.85)"/>
+  <rect x="28" y="16" width="100" height="22" rx="4" fill="#F9821C"/>
+  <rect x="155" y="20" width="50" height="14" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="220" y="20" width="50" height="14" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="285" y="20" width="50" height="14" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="670" y="12" width="102" height="32" rx="16" fill="#F9821C"/>
+
+  <!-- Hero section -->
+  <rect x="0" y="56" width="800" height="240" fill="url(#bg4)"/>
+  <!-- Dot grid -->
+  <pattern id="dots" x="0" y="0" width="36" height="36" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="1" fill="white" opacity="0.06"/>
+  </pattern>
+  <rect x="0" y="56" width="800" height="240" fill="url(#dots)"/>
+  <!-- Orb 1 -->
+  <circle cx="640" cy="156" r="140" fill="#F9821C" opacity="0.08" filter="blur(40px)"/>
+  <!-- Orb 2 -->
+  <circle cx="100" cy="200" r="100" fill="#0089F7" opacity="0.07" filter="blur(30px)"/>
+
+  <rect x="80" y="90" width="180" height="28" rx="14" fill="#F9821C" opacity="0.15" stroke="#F9821C" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="116" y="100" width="108" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+
+  <rect x="60" y="134" width="340" height="36" rx="6" fill="#ffffff" opacity="0.9"/>
+  <rect x="60" y="180" width="300" height="14" rx="3" fill="#ffffff" opacity="0.35"/>
+  <rect x="60" y="202" width="260" height="12" rx="3" fill="#ffffff" opacity="0.2"/>
+  <rect x="60" y="232" width="140" height="40" rx="20" fill="#F9821C"/>
+  <rect x="214" y="236" width="120" height="32" rx="16" fill="transparent" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <rect x="228" y="244" width="92" height="14" rx="3" fill="#ffffff" opacity="0.6"/>
+
+  <!-- Right side floating card -->
+  <rect x="490" y="72" width="280" height="208" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <!-- Mini chart inside card -->
+  <rect x="510" y="92" width="100" height="10" rx="3" fill="#ffffff" opacity="0.6"/>
+  <rect x="510" y="112" width="60" height="30" rx="4" fill="#F9821C" opacity="0.15"/>
+  <rect x="510" y="112" width="60" height="30" rx="4" stroke="#F9821C" stroke-width="1" stroke-opacity="0.4" fill="none"/>
+  <rect x="520" y="119" width="40" height="16" rx="3" fill="#F9821C" opacity="0.7"/>
+  <rect x="582" y="126" width="50" height="10" rx="3" fill="#22c55e" opacity="0.7"/>
+  <!-- Sparkline -->
+  <polyline points="510,190 540,175 570,182 600,162 630,155 660,145 688,148 716,138 744,130 760,128" stroke="#F9821C" stroke-width="2" fill="none" stroke-linejoin="round"/>
+  <path d="M510,190 540,175 570,182 600,162 630,155 660,145 688,148 716,138 744,130 760,128 V210 H510Z" fill="#F9821C" opacity="0.08"/>
+  <rect x="510" y="218" width="80" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="640" y="218" width="100" height="22" rx="11" fill="#F9821C"/>
+
+  <!-- Feature cards row -->
+  <rect x="28" y="312" width="228" height="100" rx="12" fill="url(#card4)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="48" y="332" width="44" height="44" rx="10" fill="#F9821C" opacity="0.15"/>
+  <rect x="58" y="342" width="24" height="24" rx="4" fill="#F9821C" opacity="0.6"/>
+  <rect x="104" y="336" width="100" height="12" rx="3" fill="#ffffff" opacity="0.75"/>
+  <rect x="104" y="356" width="120" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="104" y="372" width="100" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="104" y="388" width="80" height="8" rx="3" fill="#F9821C" opacity="0.6"/>
+
+  <rect x="268" y="312" width="228" height="100" rx="12" fill="url(#card4)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="288" y="332" width="44" height="44" rx="10" fill="#0089F7" opacity="0.15"/>
+  <rect x="298" y="342" width="24" height="24" rx="4" fill="#0089F7" opacity="0.6"/>
+  <rect x="344" y="336" width="100" height="12" rx="3" fill="#ffffff" opacity="0.75"/>
+  <rect x="344" y="356" width="120" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="344" y="372" width="100" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="344" y="388" width="80" height="8" rx="3" fill="#0089F7" opacity="0.6"/>
+
+  <rect x="508" y="312" width="228" height="100" rx="12" fill="url(#card4)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <rect x="528" y="332" width="44" height="44" rx="10" fill="#22c55e" opacity="0.15"/>
+  <rect x="538" y="342" width="24" height="24" rx="4" fill="#22c55e" opacity="0.6"/>
+  <rect x="584" y="336" width="100" height="12" rx="3" fill="#ffffff" opacity="0.75"/>
+  <rect x="584" y="356" width="120" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="584" y="372" width="100" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="584" y="388" width="80" height="8" rx="3" fill="#22c55e" opacity="0.6"/>
+
+  <!-- Testimonial strip -->
+  <rect x="28" y="428" width="744" height="52" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <circle cx="54" cy="454" r="16" fill="#F9821C" opacity="0.3"/>
+  <rect x="78" y="446" width="120" height="8" rx="3" fill="#ffffff" opacity="0.6"/>
+  <rect x="78" y="462" width="80" height="6" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="400" y="449" width="350" height="8" rx="3" fill="#ffffff" opacity="0.2"/>
+
+  <rect x="0" y="490" width="800" height="43" fill="#0D0F14" opacity="0.9"/>
+  <text x="24" y="512" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#F9821C">SaaS Marketing Website</text>
+  <text x="24" y="528" font-family="system-ui,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">+320% organic traffic · 4.2s → 0.8s LCP · 99 Lighthouse</text>
+</svg>

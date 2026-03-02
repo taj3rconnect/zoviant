@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533">
+  <defs>
+    <linearGradient id="bg5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0F14"/>
+      <stop offset="100%" style="stop-color:#141720"/>
+    </linearGradient>
+    <linearGradient id="phone-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1C2030"/>
+      <stop offset="100%" style="stop-color:#252A3A"/>
+    </linearGradient>
+    <linearGradient id="app-header" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9821C"/>
+      <stop offset="100%" style="stop-color:#FF6B35"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="533" fill="url(#bg5)"/>
+
+  <!-- Background glow -->
+  <circle cx="400" cy="266" r="250" fill="#F9821C" opacity="0.04"/>
+  <circle cx="400" cy="266" r="150" fill="#0089F7" opacity="0.04"/>
+
+  <!-- Left phone (main) -->
+  <rect x="158" y="40" width="200" height="420" rx="28" fill="#0D0F14" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+  <rect x="168" y="50" width="180" height="400" rx="20" fill="url(#phone-bg)"/>
+  <!-- Notch -->
+  <rect x="228" y="54" width="64" height="18" rx="9" fill="#0D0F14"/>
+  <!-- App header -->
+  <rect x="168" y="50" width="180" height="90" rx="20" fill="url(#app-header)"/>
+  <rect x="168" y="120" width="180" height="20" fill="url(#app-header)"/>
+  <rect x="184" y="80" width="80" height="14" rx="3" fill="#ffffff" opacity="0.9"/>
+  <rect x="184" y="100" width="120" height="10" rx="3" fill="#ffffff" opacity="0.6"/>
+  <circle cx="328" cy="90" r="18" fill="rgba(255,255,255,0.2)"/>
+  <!-- App content -->
+  <rect x="184" y="152" width="148" height="60" rx="10" fill="rgba(249,130,28,0.12)" stroke="#F9821C" stroke-width="0.5" stroke-opacity="0.5"/>
+  <rect x="194" y="164" width="60" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+  <rect x="194" y="180" width="100" height="20" rx="4" fill="#ffffff" opacity="0.85"/>
+  <rect x="194" y="208" width="50" height="8" rx="3" fill="#22c55e" opacity="0.7"/>
+
+  <rect x="184" y="224" width="68" height="68" rx="10" fill="rgba(0,137,247,0.1)" stroke="#0089F7" stroke-width="0.5" stroke-opacity="0.5"/>
+  <rect x="194" y="238" width="48" height="6" rx="3" fill="#0089F7" opacity="0.7"/>
+  <rect x="194" y="252" width="40" height="16" rx="4" fill="#0089F7" opacity="0.6"/>
+  <rect x="194" y="276" width="35" height="6" rx="3" fill="#ffffff" opacity="0.4"/>
+
+  <rect x="264" y="224" width="68" height="68" rx="10" fill="rgba(34,197,94,0.1)" stroke="#22c55e" stroke-width="0.5" stroke-opacity="0.5"/>
+  <rect x="274" y="238" width="48" height="6" rx="3" fill="#22c55e" opacity="0.7"/>
+  <rect x="274" y="252" width="40" height="16" rx="4" fill="#22c55e" opacity="0.6"/>
+  <rect x="274" y="276" width="35" height="6" rx="3" fill="#ffffff" opacity="0.4"/>
+
+  <!-- List items -->
+  <rect x="184" y="304" width="148" height="1" fill="#ffffff" opacity="0.07"/>
+  <circle cx="200" cy="322" r="14" fill="#F9821C" opacity="0.2"/>
+  <rect x="222" y="314" width="80" height="8" rx="3" fill="#ffffff" opacity="0.6"/>
+  <rect x="222" y="328" width="60" height="6" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="184" y="340" width="148" height="1" fill="#ffffff" opacity="0.07"/>
+  <circle cx="200" cy="358" r="14" fill="#0089F7" opacity="0.2"/>
+  <rect x="222" y="350" width="90" height="8" rx="3" fill="#ffffff" opacity="0.6"/>
+  <rect x="222" y="364" width="50" height="6" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="184" y="376" width="148" height="1" fill="#ffffff" opacity="0.07"/>
+  <!-- Bottom nav -->
+  <rect x="168" y="414" width="180" height="36" rx="0" fill="rgba(13,15,20,0.9)"/>
+  <rect x="168" y="434" width="180" height="16" rx="0" fill="rgba(13,15,20,0.9)"/>
+  <circle cx="218" cy="428" r="12" fill="#F9821C" opacity="0.9"/>
+  <circle cx="258" cy="428" r="12" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="298" cy="428" r="12" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="338" cy="428" r="12" fill="rgba(255,255,255,0.15)"/>
+
+  <!-- Right phone (secondary) -->
+  <rect x="440" y="80" width="180" height="380" rx="26" fill="#0D0F14" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  <rect x="450" y="90" width="160" height="360" rx="18" fill="url(#phone-bg)"/>
+  <rect x="495" y="94" width="56" height="16" rx="8" fill="#0D0F14"/>
+  <!-- Dark mode app screen -->
+  <rect x="450" y="90" width="160" height="80" rx="18" fill="#141720"/>
+  <rect x="450" y="150" width="160" height="20" fill="#141720"/>
+  <rect x="466" y="112" width="70" height="12" rx="3" fill="#ffffff" opacity="0.85"/>
+  <rect x="466" y="130" width="100" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <!-- Stat cards -->
+  <rect x="462" y="182" width="66" height="56" rx="8" fill="rgba(249,130,28,0.15)"/>
+  <rect x="470" y="194" width="50" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+  <rect x="470" y="210" width="40" height="14" rx="4" fill="#F9821C"/>
+  <rect x="540" y="182" width="66" height="56" rx="8" fill="rgba(0,137,247,0.15)"/>
+  <rect x="548" y="194" width="50" height="8" rx="3" fill="#0089F7" opacity="0.8"/>
+  <rect x="548" y="210" width="40" height="14" rx="4" fill="#0089F7"/>
+  <!-- Progress rings -->
+  <circle cx="498" cy="310" r="52" fill="none" stroke="#252A3A" stroke-width="10"/>
+  <circle cx="498" cy="310" r="52" fill="none" stroke="#F9821C" stroke-width="10" stroke-dasharray="196 131" stroke-dashoffset="49"/>
+  <rect x="476" y="305" width="44" height="12" rx="4" fill="#ffffff" opacity="0.85"/>
+  <rect x="480" y="322" width="36" height="8" rx="3" fill="#F9821C" opacity="0.7"/>
+  <!-- Bottom row -->
+  <rect x="462" y="370" width="136" height="28" rx="8" fill="#F9821C"/>
+  <rect x="462" y="420" width="66" height="10" rx="3" fill="#ffffff" opacity="0.25"/>
+  <rect x="536" y="420" width="62" height="10" rx="3" fill="#ffffff" opacity="0.25)"/>
+
+  <rect x="0" y="490" width="800" height="43" fill="#0D0F14" opacity="0.9"/>
+  <text x="24" y="512" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#F9821C">Fintech Mobile App UI</text>
+  <text x="24" y="528" font-family="system-ui,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">iOS & Android · React Native · 50k+ downloads</text>
+</svg>

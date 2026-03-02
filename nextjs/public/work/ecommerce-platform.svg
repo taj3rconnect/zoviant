@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0F14"/>
+      <stop offset="100%" style="stop-color:#1C2030"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F9821C"/>
+      <stop offset="100%" style="stop-color:#FF6B35"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1C2030"/>
+      <stop offset="100%" style="stop-color:#252A3A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="533" fill="url(#bg)"/>
+
+  <!-- Top nav bar -->
+  <rect x="0" y="0" width="800" height="52" fill="#141720" opacity="0.9"/>
+  <rect x="24" y="18" width="80" height="16" rx="4" fill="#F9821C"/>
+  <rect x="140" y="20" width="50" height="12" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="204" y="20" width="50" height="12" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="268" y="20" width="50" height="12" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="680" y="14" width="96" height="24" rx="12" fill="#F9821C"/>
+  <rect x="630" y="18" width="36" height="16" rx="3" fill="#ffffff" opacity="0.15"/>
+
+  <!-- Hero banner -->
+  <rect x="0" y="52" width="800" height="180" fill="#141720"/>
+  <rect x="24" y="80" width="200" height="32" rx="6" fill="#ffffff" opacity="0.9"/>
+  <rect x="24" y="124" width="280" height="16" rx="4" fill="#ffffff" opacity="0.4"/>
+  <rect x="24" y="148" width="240" height="14" rx="4" fill="#ffffff" opacity="0.25"/>
+  <rect x="24" y="178" width="120" height="36" rx="18" fill="url(#accent)"/>
+  <rect x="160" y="182" width="100" height="28" rx="14" fill="transparent" stroke="#F9821C" stroke-width="1.5"/>
+
+  <!-- Hero product image area -->
+  <rect x="460" y="62" width="316" height="160" rx="12" fill="#252A3A"/>
+  <rect x="480" y="82" width="180" height="120" rx="8" fill="#1C2030"/>
+  <circle cx="660" cy="142" r="50" fill="#F9821C" opacity="0.15"/>
+  <rect x="498" y="100" width="140" height="8" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="498" y="116" width="100" height="6" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="498" y="148" width="80" height="28" rx="14" fill="#F9821C"/>
+
+  <!-- Product grid -->
+  <rect x="24" y="250" width="178" height="220" rx="12" fill="url(#card1)" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.1"/>
+  <rect x="36" y="262" width="154" height="120" rx="8" fill="#252A3A"/>
+  <circle cx="113" cy="322" r="35" fill="#F9821C" opacity="0.12"/>
+  <rect x="36" y="262" width="154" height="120" rx="8" fill="none" stroke="#F9821C" stroke-width="0.5" stroke-opacity="0.3"/>
+  <rect x="44" y="396" width="80" height="10" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="44" y="412" width="50" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+  <rect x="134" y="406" width="36" height="28" rx="8" fill="#F9821C"/>
+
+  <rect x="216" y="250" width="178" height="220" rx="12" fill="url(#card1)" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.1"/>
+  <rect x="228" y="262" width="154" height="120" rx="8" fill="#252A3A"/>
+  <circle cx="305" cy="322" r="35" fill="#0089F7" opacity="0.12"/>
+  <rect x="236" y="396" width="80" height="10" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="236" y="412" width="50" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+  <rect x="326" y="406" width="36" height="28" rx="8" fill="#F9821C"/>
+
+  <rect x="408" y="250" width="178" height="220" rx="12" fill="url(#card1)" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.1"/>
+  <rect x="420" y="262" width="154" height="120" rx="8" fill="#252A3A"/>
+  <circle cx="497" cy="322" r="35" fill="#22c55e" opacity="0.1"/>
+  <rect x="428" y="396" width="80" height="10" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="428" y="412" width="50" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+  <rect x="518" y="406" width="36" height="28" rx="8" fill="#F9821C"/>
+
+  <rect x="600" y="250" width="178" height="220" rx="12" fill="url(#card1)" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.1"/>
+  <rect x="612" y="262" width="154" height="120" rx="8" fill="#252A3A"/>
+  <circle cx="689" cy="322" r="35" fill="#F9821C" opacity="0.12"/>
+  <rect x="620" y="396" width="80" height="10" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="620" y="412" width="50" height="8" rx="3" fill="#F9821C" opacity="0.8"/>
+  <rect x="710" y="406" width="36" height="28" rx="8" fill="#F9821C"/>
+
+  <!-- Label overlay -->
+  <rect x="0" y="490" width="800" height="43" fill="#0D0F14" opacity="0.9"/>
+  <text x="24" y="512" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#F9821C">E-Commerce Platform</text>
+  <text x="24" y="528" font-family="system-ui,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">+180% revenue · 98 Lighthouse score</text>
+</svg>

@@ -1,0 +1,265 @@
+/* ── Clients Strip ─────────────────────────────── */
+.clients {
+  padding: 2.5rem 0;
+  background: var(--color-bg-soft);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.clientsLabel {
+  text-align: center;
+  font-size: .8125rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: 1.5rem;
+}
+
+.clientsTrack {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  overflow: hidden;
+  animation: marquee 25s linear infinite;
+  white-space: nowrap;
+}
+
+.clientLogo {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.0625rem;
+  color: var(--color-muted);
+  opacity: .6;
+  flex-shrink: 0;
+  transition: opacity var(--transition);
+}
+
+.clientLogo:hover { opacity: 1; }
+
+/* ── About ─────────────────────────────────────── */
+.about { background: var(--color-bg-soft); }
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.aboutImgGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  aspect-ratio: 1;
+}
+
+.statCard {
+  background: var(--color-bg);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: var(--shadow-md);
+}
+
+.statCard strong {
+  font-family: var(--font-head);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-orange);
+  line-height: 1;
+  margin-bottom: .375rem;
+}
+
+.statCard span { font-size: .875rem; color: var(--color-muted); font-weight: 500; }
+.statCard:nth-child(2) { align-self: end; }
+.statCard:nth-child(3) { align-self: start; }
+
+.aboutText {
+  font-size: 1.0625rem;
+  color: var(--color-body);
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.features { display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2rem; }
+
+.feature {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.featureIcon {
+  width: 36px; height: 36px;
+  border-radius: var(--radius-sm);
+  background: rgba(249,130,28,.12);
+  color: var(--color-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.feature strong { display: block; font-size: .9375rem; color: var(--color-dark); margin-bottom: .25rem; }
+.feature p { font-size: .9rem; color: var(--color-muted); margin: 0; }
+
+/* ── Process ───────────────────────────────────── */
+.process { background: var(--color-bg); }
+
+.steps {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+  padding: 1rem;
+  position: relative;
+}
+
+.stepNumber {
+  font-family: var(--font-head);
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--color-orange-light);
+  letter-spacing: -0.04em;
+  margin-bottom: -1.5rem;
+}
+
+.stepIcon {
+  width: 64px; height: 64px;
+  border-radius: var(--radius-md);
+  background: var(--color-orange-light);
+  color: var(--color-orange);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.stepTitle { font-size: 1.0625rem; font-weight: 700; color: var(--color-dark); margin-bottom: .5rem; }
+.stepDesc  { font-size: .9rem; color: var(--color-muted); line-height: 1.65; }
+
+.connector {
+  flex: 0 0 40px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-orange), var(--color-blue));
+  margin-top: 80px;
+  opacity: .4;
+}
+
+/* ── Portfolio Preview ─────────────────────────── */
+.portfolio { background: var(--color-bg-soft); }
+
+/* ── Testimonials ──────────────────────────────── */
+.testimonials { background: var(--color-dark); }
+
+.testimonialsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.tCard {
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: all var(--transition);
+}
+
+.tCard:hover {
+  background: rgba(255,255,255,.08);
+  transform: translateY(-4px);
+}
+
+.tStars { display: flex; gap: .25rem; color: #FBBF24; }
+
+.tText {
+  font-size: 1rem;
+  color: rgba(255,255,255,.8);
+  line-height: 1.75;
+  flex: 1;
+}
+
+.tAuthor { display: flex; align-items: center; gap: .875rem; margin-top: auto; }
+
+.tAvatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-orange), var(--color-blue));
+  flex-shrink: 0;
+}
+
+.tName { display: block; font-family: var(--font-head); font-weight: 700; font-size: .9375rem; color: #fff; }
+.tRole { font-size: .8125rem; color: rgba(255,255,255,.5); }
+
+/* ── CTA Banner ────────────────────────────────── */
+.ctaBanner {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4rem, 8vw, 7rem) 0;
+  background: linear-gradient(135deg, var(--color-orange-dark) 0%, var(--color-orange) 40%, #FF8C42 70%, var(--color-blue) 100%);
+}
+
+.ctaBannerBg {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255,255,255,.1) 1px, transparent 1px);
+  background-size: 28px 28px;
+  animation: gridDrift 15s linear infinite;
+}
+
+.ctaBannerContent {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+.ctaTitle {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+.ctaText {
+  font-size: 1.1875rem;
+  color: rgba(255,255,255,.85);
+  margin-bottom: 2.5rem;
+}
+
+.ctaActions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+  .aboutGrid { grid-template-columns: 1fr; gap: 3rem; }
+  .testimonialsGrid { grid-template-columns: 1fr; }
+  .steps { flex-direction: column; gap: 1.5rem; }
+  .connector { display: none; }
+}
+
+@media (max-width: 768px) {
+  .aboutImgGrid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+  .ctaActions { flex-direction: column; align-items: stretch; }
+}

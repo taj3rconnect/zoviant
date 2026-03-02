@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D0F14"/>
+      <stop offset="100%" style="stop-color:#141720"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#F9821C" stop-opacity="0.2"/>
+      <stop offset="100%" style="stop-color:#F9821C"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#0089F7" stop-opacity="0.2"/>
+      <stop offset="100%" style="stop-color:#0089F7"/>
+    </linearGradient>
+    <linearGradient id="line1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#F9821C"/>
+      <stop offset="100%" style="stop-color:#0089F7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="533" fill="url(#bg2)"/>
+
+  <!-- Sidebar -->
+  <rect x="0" y="0" width="190" height="533" fill="#141720"/>
+  <rect x="20" y="24" width="100" height="20" rx="4" fill="#F9821C"/>
+  <rect x="20" y="64" width="150" height="36" rx="8" fill="#F9821C" opacity="0.15"/>
+  <rect x="36" y="76" width="12" height="12" rx="2" fill="#F9821C"/>
+  <rect x="56" y="78" width="70" height="8" rx="3" fill="#ffffff" opacity="0.7"/>
+  <rect x="20" y="108" width="150" height="36" rx="8" fill="transparent"/>
+  <rect x="36" y="120" width="12" height="12" rx="2" fill="#ffffff" opacity="0.3"/>
+  <rect x="56" y="122" width="60" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="20" y="152" width="150" height="36" rx="8" fill="transparent"/>
+  <rect x="36" y="164" width="12" height="12" rx="2" fill="#ffffff" opacity="0.3"/>
+  <rect x="56" y="166" width="80" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="20" y="196" width="150" height="36" rx="8" fill="transparent"/>
+  <rect x="36" y="208" width="12" height="12" rx="2" fill="#ffffff" opacity="0.3"/>
+  <rect x="56" y="210" width="55" height="8" rx="3" fill="#ffffff" opacity="0.3"/>
+
+  <!-- Top bar -->
+  <rect x="190" y="0" width="610" height="56" fill="#1C2030"/>
+  <rect x="210" y="18" width="160" height="20" rx="4" fill="#252A3A"/>
+  <circle cx="680" cy="28" r="18" fill="#F9821C" opacity="0.2"/>
+  <circle cx="680" cy="28" r="12" fill="#F9821C" opacity="0.4"/>
+  <rect x="714" y="14" width="70" height="28" rx="6" fill="#F9821C"/>
+
+  <!-- KPI cards -->
+  <rect x="210" y="72" width="132" height="80" rx="10" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="222" y="84" width="60" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="222" y="100" width="80" height="20" rx="4" fill="#ffffff" opacity="0.85"/>
+  <rect x="222" y="128" width="50" height="8" rx="3" fill="#22c55e" opacity="0.8"/>
+
+  <rect x="354" y="72" width="132" height="80" rx="10" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="366" y="84" width="60" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="366" y="100" width="80" height="20" rx="4" fill="#F9821C" opacity="0.9"/>
+  <rect x="366" y="128" width="50" height="8" rx="3" fill="#22c55e" opacity="0.8"/>
+
+  <rect x="498" y="72" width="132" height="80" rx="10" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="510" y="84" width="60" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="510" y="100" width="80" height="20" rx="4" fill="#0089F7" opacity="0.9"/>
+  <rect x="510" y="128" width="50" height="8" rx="3" fill="#22c55e" opacity="0.8"/>
+
+  <rect x="642" y="72" width="148" height="80" rx="10" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="654" y="84" width="60" height="8" rx="3" fill="#ffffff" opacity="0.4"/>
+  <rect x="654" y="100" width="80" height="20" rx="4" fill="#ffffff" opacity="0.85"/>
+  <rect x="654" y="128" width="50" height="8" rx="3" fill="#ef4444" opacity="0.8"/>
+
+  <!-- Main chart -->
+  <rect x="210" y="168" width="400" height="220" rx="12" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="226" y="184" width="100" height="12" rx="3" fill="#ffffff" opacity="0.6"/>
+  <!-- Bar chart bars -->
+  <rect x="240" y="290" width="28" height="80" rx="4" fill="url(#bar1)"/>
+  <rect x="280" y="270" width="28" height="100" rx="4" fill="url(#bar1)"/>
+  <rect x="320" y="250" width="28" height="120" rx="4" fill="url(#bar1)"/>
+  <rect x="360" y="260" width="28" height="110" rx="4" fill="url(#bar2)"/>
+  <rect x="400" y="230" width="28" height="140" rx="4" fill="url(#bar1)"/>
+  <rect x="440" y="240" width="28" height="130" rx="4" fill="url(#bar2)"/>
+  <rect x="480" y="210" width="28" height="160" rx="4" fill="url(#bar1)"/>
+  <rect x="520" y="220" width="28" height="150" rx="4" fill="url(#bar2)"/>
+  <!-- X axis -->
+  <rect x="226" y="375" width="368" height="1" fill="#ffffff" opacity="0.1"/>
+
+  <!-- Donut chart -->
+  <rect x="622" y="168" width="168" height="220" rx="12" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="638" y="184" width="80" height="12" rx="3" fill="#ffffff" opacity="0.6"/>
+  <circle cx="706" cy="295" r="58" fill="none" stroke="#252A3A" stroke-width="22"/>
+  <circle cx="706" cy="295" r="58" fill="none" stroke="#F9821C" stroke-width="22" stroke-dasharray="218 146" stroke-dashoffset="55"/>
+  <circle cx="706" cy="295" r="58" fill="none" stroke="#0089F7" stroke-width="22" stroke-dasharray="100 264" stroke-dashoffset="-163"/>
+  <text x="706" y="290" font-family="system-ui,sans-serif" font-size="18" font-weight="800" fill="white" text-anchor="middle">67%</text>
+  <text x="706" y="306" font-family="system-ui,sans-serif" font-size="10" fill="white" opacity="0.5" text-anchor="middle">target</text>
+
+  <!-- Table -->
+  <rect x="210" y="400" width="580" height="120" rx="12" fill="#1C2030" stroke="#ffffff" stroke-width="0.5" stroke-opacity="0.08"/>
+  <rect x="226" y="414" width="80" height="10" rx="3" fill="#ffffff" opacity="0.6"/>
+  <rect x="226" y="438" width="548" height="1" fill="#ffffff" opacity="0.07"/>
+  <rect x="226" y="450" width="100" height="8" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="500" y="450" width="60" height="8" rx="3" fill="#22c55e" opacity="0.7"/>
+  <rect x="226" y="470" width="120" height="8" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="500" y="470" width="60" height="8" rx="3" fill="#F9821C" opacity="0.7"/>
+  <rect x="226" y="490" width="90" height="8" rx="3" fill="#ffffff" opacity="0.5"/>
+  <rect x="500" y="490" width="60" height="8" rx="3" fill="#0089F7" opacity="0.7"/>
+
+  <rect x="0" y="490" width="800" height="43" fill="#0D0F14" opacity="0.9"/>
+  <text x="24" y="512" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#F9821C">SaaS Analytics Dashboard</text>
+  <text x="24" y="528" font-family="system-ui,sans-serif" font-size="11" fill="#ffffff" opacity="0.5">B2B · Real-time data visualization · 12k daily users</text>
+</svg>

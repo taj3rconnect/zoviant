@@ -1,0 +1,13 @@
+# WordPress
+wp-config.php
+*.log
+
+# Next.js
+nextjs/node_modules/
+nextjs/.next/
+nextjs/.env.local
+nextjs/.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
